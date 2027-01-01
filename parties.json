@@ -1,0 +1,20 @@
+[
+    {
+        "party_id": "c639f7ae-870d-42b7-8202-020a584cf62e",
+        "name": "Ahmad",
+        "guests": 2,
+        "arrival_time": "2026-12-15T12:59:24",
+        "status": "Waiting",
+        "table_id": null,
+        "seated_at": null
+    },
+    {
+        "party_id": "2b812cd3-964c-4877-97d9-30050a3be10e",
+        "name": "Ayesha Ahmad",
+        "guests": 2,
+        "arrival_time": "2026-12-15T13:13:25",
+        "status": "Waiting",
+        "table_id": null,
+        "seated_at": null
+    }
+]
